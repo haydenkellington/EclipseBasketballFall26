@@ -1,0 +1,22 @@
+{
+  "source": "original MatchupPredictor",
+  "compared_requests": 43,
+  "zones": {
+    "Restricted Area": 13,
+    "In The Paint (Non-RA)": 6,
+    "Mid-Range": 9,
+    "Left Corner 3": 1,
+    "Right Corner 3": 3,
+    "Above the Break 3": 9,
+    "Backcourt": 2
+  },
+  "venues": [
+    "home",
+    "away",
+    "neutral"
+  ],
+  "missing_defender_checked": true,
+  "periods": "regulation and overtime",
+  "max_prediction_error": 0,
+  "features_exact": true
+}
