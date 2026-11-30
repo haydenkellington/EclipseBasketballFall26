@@ -1,0 +1,41 @@
+feature,importance
+categorical__shot_type_2PT Field Goal,0.37151864
+numeric__shot_distance,0.318524
+categorical__shot_zone_basic_Above the Break 3,0.0978089
+numeric__player_zone_prior_fg_pct_smoothed,0.04582062
+numeric__is_final_5_seconds_period,0.01866689
+numeric__y_ft,0.013804892
+numeric__x_ft,0.009891102
+numeric__seconds_remaining_period,0.009369624
+categorical__shot_zone_area_Back Court(BC),0.008990987
+numeric__opponent_zone_prior_fg_pct_smoothed,0.0069755763
+numeric__is_overtime,0.006264308
+categorical__shot_zone_area_Right Side Center(RC),0.0055933367
+numeric__is_late_fourth,0.0055554314
+categorical__shot_zone_basic_Backcourt,0.005301833
+numeric__is_home,0.005093606
+numeric__player_zone_prior_attempts,0.0049951193
+numeric__player_prior_three_point_share,0.004981909
+numeric__player_prior_fg_pct_smoothed,0.00477565
+numeric__period,0.004771136
+numeric__player_has_history,0.0045832307
+numeric__opponent_prior_attempts,0.00438231
+numeric__is_playoffs,0.004353765
+numeric__opponent_zone_prior_attempts,0.004302646
+numeric__player_prior_attempts,0.0040982915
+numeric__opponent_prior_fg_pct_smoothed,0.0040810863
+categorical__shot_zone_basic_Mid-Range,0.0040534027
+categorical__shot_zone_area_Center(C),0.0038835004
+categorical__season_2025-26,0.0030627816
+categorical__shot_zone_basic_In The Paint (Non-RA),0.002993895
+categorical__shot_zone_area_Left Side(L),0.002904765
+categorical__shot_zone_area_Right Side(R),0.0027775597
+categorical__season_2024-25,0.0027292273
+categorical__shot_type_3PT Field Goal,0.0016893387
+categorical__shot_zone_area_Left Side Center(LC),0.0014006748
+numeric__player_zone_has_history,0.0
+numeric__opponent_has_history,0.0
+numeric__opponent_zone_has_history,0.0
+categorical__shot_zone_basic_Right Corner 3,0.0
+categorical__shot_zone_basic_Left Corner 3,0.0
+categorical__shot_zone_basic_Restricted Area,0.0

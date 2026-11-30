@@ -1,0 +1,9 @@
+﻿services:
+  - type: web
+    name: shot-lab-api
+    runtime: python
+    plan: free
+    branch: shaurya-work
+    buildCommand: pip install -r requirements-backend.txt -r shot_model/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
