@@ -1,7 +1,25 @@
+﻿# Python environments
 .venv/
 venv/
+
+# Python generated files
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.DS_Store
 .jupyter/
+
+# Node generated files
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Large generated experiment output
+/model_outputs/test_predictions.csv
+
+# Operating system files
+.DS_Store

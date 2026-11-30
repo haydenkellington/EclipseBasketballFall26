@@ -1,0 +1,6 @@
+{
+  "name": "Eclipse Project",
+  "description": "Minimal basketball situational shot probability and player shot map prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
