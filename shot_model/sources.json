@@ -1,0 +1,67 @@
+{
+  "original_shot_archives": [
+    {
+      "source_archive": "shotdetail_2024.tar.xz",
+      "sha256": "950100f9c84fe750ae2ac8eaeb82d24cdfb9f60a9ed04ceaa66f64789d7c216e"
+    },
+    {
+      "source_archive": "shotdetail_2025.tar.xz",
+      "sha256": "dcb6c29edda8463132ab62f63118b5cee80d751bcbee9ad98fa38ebe12e6d33c"
+    },
+    {
+      "source_archive": "shotdetail_po_2024.tar.xz",
+      "sha256": "2a972625db433504486d837c38c917146da269939e6d984b8024f148d3d79507"
+    },
+    {
+      "source_archive": "shotdetail_po_2025 (1).tar.xz",
+      "sha256": "3c7cf568af492ff3fa7c348d8de82ac8cff74bd37f1040c0daedc073ed5ede34"
+    }
+  ],
+  "player_context": {
+    "repository": "https://github.com/llimllib/nba_data",
+    "commit": "0b93eb3bca76f6f17d743e74da6c4c7b7216b8bd",
+    "season_convention": "end year: 2025 means 2024-25",
+    "files": [
+      {
+        "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2024/data.parquet",
+        "sha256": "73ad4a13099b63e3ba4d3bc3d8b2da0b400aea556b265af5004fc1a17452e851"
+      },
+      {
+        "url": "https://basketball-data.billmill.org/nba/stats/player_season_stats/season=2024/data.parquet",
+        "sha256": "cab1b421b4cc6621c611765c7a75508d6d5990bfa79a9077ad47b2dccb906864"
+      },
+      {
+        "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2025/data.parquet",
+        "sha256": "e974d0e94025b1bbb00af90441f943938230122304c9677c850dc134cff1d3bb"
+      },
+      {
+        "url": "https://basketball-data.billmill.org/nba/stats/player_season_stats/season=2025/data.parquet",
+        "sha256": "f453d9bce43ae05812d03a9b2c4d51a06eef67a93ea0c7fb659cb4dad62e477e"
+      },
+      {
+        "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2026/data.parquet",
+        "sha256": "df9cd24ad752c306a08ef2dbd7bd9160335db507b96efa9ce1650d951392f801"
+      },
+      {
+        "url": "https://basketball-data.billmill.org/nba/stats/player_season_stats/season=2026/data.parquet",
+        "sha256": "d09116960b247a854d1fc7d875cb27043793b71d6e5b315baabddf589352b52a"
+      }
+    ]
+  },
+  "defender_attribution": {
+    "endpoint": "https://stats.nba.com/stats/videodetailsasset",
+    "measure": "DEF_FGA",
+    "manifest_sha256": "939bf01dbcb68410fd702bbb318fdb7cb9554efc79857f44c3e0d6fa359f71b3",
+    "mapping_sha256": "4b6b7a94c9ba834401f849503f30573de084e37b60e4a81a09250136e3d2fc4e",
+    "matched_shots": 419860
+  },
+  "selected_model_sha256": "81ae706a7a301f15bb8bc7c85d99d75e6c9246877e998da6b9cc10ef8651174d",
+  "builder_sha256": {
+    "shot_history_features.py": "deb98556bb843cc379ebfcf1020330548cdd8f667be68b04bbdce03565ee86c8",
+    "context_features.py": "814c09f5a7f5c008b352578f909521668e285679c1b2f64cbb896b5f06715768",
+    "defender_features.py": "33b0626d9c3906fd2e322d3b682f4e06ea6ca41662f7470c80d5643a40e21ffc",
+    "shot_actions.py": "3525d16b25138cf231505fc40fc77bccb2a1ff338e5009fff76bb35962419d6a",
+    "shot_geometry.py": "4bad79c44cdce44c2d2f2adbea9b25c76df83a217d82c2a54ee7c7fc6b02286e",
+    "train_matchup_model.py": "b908c67f43294650b270cef839bdf3007ffa414598452b32eb1e696440fc1ab6"
+  }
+}
