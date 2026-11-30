@@ -1,8 +1,8 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 from typing import Any, Literal
 import math
-
+import os
 import pandas as pd
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -58,7 +58,7 @@ def _normalise_catalog() -> dict[str, Any]:
         player_id = _as_id(player["id"])
         team_id = _as_id(player.get("team_id", ""))
         team = _TEAMS_BY_ID.get(team_id, {})
-        team_name, team_abbreviation = _team_display(team, team_id) if team else ("Unknown team", "—")
+        team_name, team_abbreviation = _team_display(team, team_id) if team else ("Unknown team", "â€”")
         players.append(
             {
                 "id": player_id,
@@ -67,8 +67,8 @@ def _normalise_catalog() -> dict[str, Any]:
                 "team": team_name,
                 "team_abbr": team_abbreviation,
                 # The model snapshot does not guarantee jersey numbers or positions.
-                "number": str(player.get("number") or player.get("jersey_number") or "—"),
-                "position": str(player.get("position") or player.get("pos") or "—"),
+                "number": str(player.get("number") or player.get("jersey_number") or "â€”"),
+                "position": str(player.get("position") or player.get("pos") or "â€”"),
             }
         )
     players.sort(key=lambda item: (item["name"].casefold(), item["id"]))
@@ -133,14 +133,20 @@ app = FastAPI(
     version="1.0.0",
 )
 
+allowed_origins = [
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+for origin in os.getenv("FRONTEND_URL", "").split(","):
+    origin = origin.strip().rstrip("/")
+    if origin and origin not in allowed_origins:
+        allowed_origins.append(origin)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],
